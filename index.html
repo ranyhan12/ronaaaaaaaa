@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Air Detox - CO₂ Capture & Conversion Technology</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            400: '#FFD700',
+                            500: '#F5C842',
+                            600: '#DAA520',
+                            700: '#B8860B'
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.6s ease-in-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'float': 'float 3s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(30px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #FFD700 0%, #F5C842 50%, #DAA520 100%);
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(255, 215, 0, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-black/90 backdrop-blur-sm border-b border-gold-600/30">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 gold-gradient rounded-full flex items-center justify-center">
+                        <i data-lucide="wind" class="w-6 h-6 text-black"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gold-400">Urban Air Detox</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-gold-400 transition-colors">Home</a>
+                    <a href="#problem" class="hover:text-gold-400 transition-colors">Problem</a>
+                    <a href="#solution" class="hover:text-gold-400 transition-colors">Solution</a>
+                    <a href="#technical" class="hover:text-gold-400 transition-colors">Technical</a>
+                    <a href="#results" class="hover:text-gold-400 transition-colors">Results</a>
+                    <a href="#future" class="hover:text-gold-400 transition-colors">Future</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-20 w-96 h-96 bg-gold-400 rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-20 right-20 w-64 h-64 bg-gold-600 rounded-full blur-3xl animate-float" style="animation-delay: 1s;"></div>
+        </div>
+        <div class="container mx-auto px-6 py-20 relative z-10">
+            <div class="max-w-4xl mx-auto text-center animate-fade-in">
+                <h2 class="text-6xl md:text-8xl font-bold mb-6 text-shadow">
+                    <span class="text-gold-400">URBAN AIR</span><br>
+                    <span class="text-white">DETOX</span>
+                </h2>
+                <p class="text-xl md:text-2xl mb-8 text-gray-300 leading-relaxed">
+                    Revolutionary CO₂ Capture & Conversion Technology
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 mt-12">
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-gold-400 mb-2">49%</div>
+                        <p class="text-gray-400">Global Warming Increase (2016-2022)</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-gold-400 mb-2">63%</div>
+                        <p class="text-gray-400">Caused by CO₂ Emissions</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-gold-400 mb-2">0.8</div>
+                        <p class="text-gray-400">Tons CO₂ per Ton Cement</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Statement -->
+    <section id="problem" class="py-20 bg-gradient-to-b from-black to-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h3 class="text-4xl md:text-5xl font-bold text-center mb-16 text-gold-400">The Climate Crisis</h3>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="animate-slide-up">
+                        <h4 class="text-2xl font-bold mb-6 text-white">The Challenge We Face</h4>
+                        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                            Air pollution from industries, vehicles, and other sources has become one of the most pressing environmental challenges of our time. The cement industry alone contributes significantly to global CO₂ emissions, with each ton of cement production releasing approximately 0.8 tons of carbon dioxide into the atmosphere.
+                        </p>
+                        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                            Between 2016 and 2022, air pollution has contributed to a 49% increase in global warming, with 63% of this increase directly attributed to carbon dioxide emissions. The Asyut Cement Industry serves as our primary case study, representing countless industrial facilities worldwide that need immediate intervention.
+                        </p>
+                        <div class="flex items-center space-x-4 text-gold-400">
+                            <i data-lucide="alert-triangle" class="w-6 h-6"></i>
+                            <span class="font-semibold">Urgent action required to prevent irreversible climate damage</span>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="bg-gray-800 p-8 rounded-2xl card-hover border border-gold-600/30">
+                            <h5 class="text-xl font-bold mb-6 text-gold-400">Impact Statistics</h5>
+                            <div class="space-y-4">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-gray-300">CO₂ from Cement Industry</span>
+                                    <span class="text-white font-bold">8% Global Emissions</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-gray-300">Annual Global Cement Production</span>
+                                    <span class="text-white font-bold">4.6 Billion Tons</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-gray-300">Resulting CO₂ Emissions</span>
+                                    <span class="text-white font-bold">3.68 Billion Tons</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-gray-300">Temperature Rise Target</span>
+                                    <span class="text-red-400 font-bold">Critical: <1.5°C</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Overview -->
+    <section id="solution" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h3 class="text-4xl md:text-5xl font-bold text-center mb-16 text-gold-400">Our Revolutionary Solution</h3>
+                <div class="text-center mb-12">
+                    <p class="text-xl text-gray-300 leading-relaxed max-w-4xl mx-auto">
+                        The Urban Air Detox project presents an innovative approach to carbon capture and conversion, utilizing advanced thermodynamic principles and refrigeration technology to transform harmful CO₂ emissions into valuable products.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 mb-16">
+                    <div class="bg-black p-8 rounded-2xl card-hover border border-gold-600/30 text-center">
+                        <div class="w-16 h-16 gold-gradient rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="zap" class="w-8 h-8 text-black"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4 text-white">Capture</h4>
+                        <p class="text-gray-300">Advanced filtration and compression systems capture CO₂ directly from industrial chimneys</p>
+                    </div>
+                    <div class="bg-black p-8 rounded-2xl card-hover border border-gold-600/30 text-center">
+                        <div class="w-16 h-16 gold-gradient rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="snowflake" class="w-8 h-8 text-black"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4 text-white">Solidify</h4>
+                        <p class="text-gray-300">Refrigeration system reaches -60°C to solidify CO₂ using high pressure and low temperature</p>
+                    </div>
+                    <div class="bg-black p-8 rounded-2xl card-hover border border-gold-600/30 text-center">
+                        <div class="w-16 h-16 gold-gradient rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="recycle" class="w-8 h-8 text-black"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4 text-white">Convert</h4>
+                        <p class="text-gray-300">Transform solid CO₂ into useful products like pharmaceutical compounds and ink</p>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-gray-800 to-black p-8 rounded-2xl border border-gold-600/50">
+                    <h4 class="text-2xl font-bold mb-6 text-gold-400">Scientific Foundation</h4>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h5 class="text-lg font-semibold mb-4 text-white">Ideal Gas Law Application</h5>
+                            <p class="text-gray-300 mb-4">
+                                Our system leverages the ideal gas law (PV=nRT) to calculate precise volumes and pressures needed for CO₂ solidification. This ensures optimal efficiency in the capture and conversion process.
+                            </p>
+                            <div class="bg-gray-900 p-4 rounded-lg">
+                                <code class="text-gold-400">PV = nRT</code><br>
+                                <span class="text-sm text-gray-400">Where P=Pressure, V=Volume, n=Moles, R=Gas Constant, T=Temperature</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="text-lg font-semibold mb-4 text-white">Thermodynamic Efficiency</h5>
+                            <p class="text-gray-300 mb-4">
+                                The refrigeration system operates at -60°C, well below CO₂'s solidification point of -56°C, ensuring complete phase transition from gas to solid state.
+                            </p>
+                            <div class="space-y-2">
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Operating Temperature:</span>
+                                    <span class="text-white">-60°C</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">CO₂ Solidification Point:</span>
+                                    <span class="text-white">-56°C</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Operating Pressure:</span>
+                                    <span class="text-white">423 KPa</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Details -->
+    <section id="technical" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h3 class="text-4xl md:text-5xl font-bold text-center mb-16 text-gold-400">Technical Implementation</h3>
+                
+                <!-- Large Scale Implementation -->
+                <div class="mb-16">
+                    <h4 class="text-3xl font-bold mb-8 text-white">Large Scale: Industrial Application</h4>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="bg-gray-900 p-8 rounded-2xl border border-gold-600/30">
+                            <h5 class="text-xl font-bold mb-6 text-gold-400">Asyut Cement Industry Specifications</h5>
+                            <div class="space-y-4">
+                                <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                                    <span class="text-gray-300">Chimney Diameter</span>
+                                    <span class="text-white font-bold">470 cm</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                                    <span class="text-gray-300">CO₂ per Ton Cement</span>
+                                    <span class="text-white font-bold">0.8 tons</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                                    <span class="text-gray-300">Required Volume</span>
+                                    <span class="text-white font-bold">3.44599×10⁻⁵ cm³</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2">
+                                    <span class="text-gray-300">System Height</span>
+                                    <span class="text-white font-bold">1.986×10⁻¹⁰ cm</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-900 p-8 rounded-2xl border border-gold-600/30">
+                            <h5 class="text-xl font-bold mb-6 text-gold-400">Annual Impact Projection</h5>
+                            <div class="space-y-6">
+                                <div class="text-center">
+                                    <div class="text-3xl font-bold text-gold-400 mb-2">3.68×10⁷</div>
+                                    <p class="text-gray-300">Tons CO₂ Captured Annually</p>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-3xl font-bold text-green-400 mb-2">100%</div>
+                                    <p class="text-gray-300">Emission Reduction from Target Industry</p>
+                                </div>
+                                <p class="text-sm text-gray-400 text-center">
+                                    Based on current cement production levels and system efficiency rates
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small Scale Prototype -->
+                <div class="mb-16">
+                    <h4 class="text-3xl font-bold mb-8 text-white">Small Scale: Research Prototype</h4>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="bg-gray-900 p-8 rounded-2xl border border-gold-600/30">
+                            <h5 class="text-xl font-bold mb-6 text-gold-400">Prototype Specifications</h5>
+                            <div class="space-y-4">
+                                <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                                    <span class="text-gray-300">Cylinder Diameter</span>
+                                    <span class="text-white font-bold">35 cm</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                                    <span class="text-gray-300">Cylinder Height</span>
+                                    <span class="text-white font-bold">37 cm</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                                    <span class="text-gray-300">Total Volume</span>
+                                    <span class="text-white font-bold">3.5598×10⁴ cm³</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2">
+                                    <span class="text-gray-300">CO₂ from 1kg Wood</span>
+                                    <span class="text-white font-bold">1.7 kg</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-900 p-8 rounded-2xl border border-gold-600/30">
+                            <h5 class="text-xl font-bold mb-6 text-gold-400">Refrigeration System</h5>
+                            <div class="space-y-4 text-gray-300">
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-2 h-2 bg-gold-400 rounded-full mt-2"></div>
+                                    <p>Copper tube pipes for condenser and evaporator wrapping</p>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-2 h-2 bg-gold-400 rounded-full mt-2"></div>
+                                    <p>Efficiency fan positioned between condenser and evaporator</p>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-2 h-2 bg-gold-400 rounded-full mt-2"></div>
+                                    <p>Air filtration system for large particle capture</p>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-2 h-2 bg-gold-400 rounded-full mt-2"></div>
+                                    <p>R134A refrigerant motor for optimal gas circulation</p>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-2 h-2 bg-gold-400 rounded-full mt-2"></div>
+                                    <p>Freon gas system maintaining -60°C operation</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Construction Steps -->
+                <div class="bg-gradient-to-r from-gray-800 to-black p-8 rounded-2xl border border-gold-600/50">
+                    <h4 class="text-2xl font-bold mb-8 text-gold-400">Construction Methodology</h4>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h5 class="text-lg font-semibold mb-4 text-white">Structural Assembly</h5>
+                            <ol class="space-y-3 text-gray-300">
+                                <li class="flex items-start space-x-3">
+                                    <span class="bg-gold-400 text-black rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">1</span>
+                                    <span>Build cylinder structure (35cm diameter, 37cm height) with automatic gate system</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="bg-gold-400 text-black rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">2</span>
+                                    <span>Connect burning chamber to main cylinder housing</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="bg-gold-400 text-black rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">3</span>
+                                    <span>Cut copper pipes into 1.5m sections for refrigeration components</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="bg-gold-400 text-black rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">4</span>
+                                    <span>Wrap copper pipes around cylinder to form evaporator structure</span>
+                                </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h5 class="text-lg font-semibold mb-4 text-white">System Integration</h5>
+                            <ol class="space-y-3 text-gray-300" start="5">
+                                <li class="flex items-start space-x-3">
+                                    <span class="bg-gold-400 text-black rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">5</span>
+                                    <span>Form elliptical condenser structure with remaining copper piping</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="bg-gold-400 text-black rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">6</span>
+                                    <span>Connect condenser and evaporator using capillary tubing</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="bg-gold-400 text-black rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">7</span>
+                                    <span>Mount components on wooden support structure</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="bg-gold-400 text-black rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">8</span>
+                                    <span>Install R134A motor and complete Freon gas circulation system</span>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results -->
+    <section id="results" class="py-20 bg-gradient-to-b from-gray-900 to-black">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h3 class="text-4xl md:text-5xl font-bold text-center mb-16 text-gold-400">Proven Results</h3>
+                
+                <div class="grid md:grid-cols-2 gap-12 mb-16">
+                    <div class="bg-gray-900 p-8 rounded-2xl border border-gold-600/30 card-hover">
+                        <h4 class="text-2xl font-bold mb-6 text-gold-400">Performance Metrics</h4>
+                        <div class="space-y-6">
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-green-400 mb-2">-60°C</div>
+                                <p class="text-gray-300">Target Temperature Achieved</p>
+                                <p class="text-sm text-gray-400">In just 20 seconds</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-blue-400 mb-2">423 KPa</div>
+                                <p class="text-gray-300">Operating Pressure</p>
+                                <p class="text-sm text-gray-400">Optimal for CO₂ solidification</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-purple-400 mb-2">30 sec</div>
+                                <p class="text-gray-300">Complete Solidification Time</p>
+                                <p class="text-sm text-gray-400">From gas to solid state</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-900 p-8 rounded-2xl border border-gold-600/30 card-hover">
+                        <h4 class="text-2xl font-bold mb-6 text-gold-400">Product Applications</h4>
+                        <div class="space-y-6">
+                            <div>
+                                <h5 class="text-lg font-semibold mb-3 text-white">Pharmaceutical Industry</h5>
+                                <p class="text-gray-300 mb-3">Solid CO₂ reacts with magnesium to produce magnesium oxide, a key component in digestive system medications.</p>
+                                <div class="bg-black p-3 rounded">
+                                    <code class="text-gold-400">CO₂(s) + Mg → MgO + C</code>
+                                </div>
+                            </div>
+                            <div>
+                                <h5 class="text-lg font-semibold mb-3 text-white">Manufacturing Industry</h5>
+                                <p class="text-gray-300 mb-3">Pure carbon from the reaction combines with acetone and nail polish to create high-quality ink for pens and printers.</p>
+                                <div class="bg-black p-3 rounded">
+                                    <code class="text-gold-400">C + (CH₃)₂CO + colorants → Ink</code>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Environmental Impact -->
+                <div class="bg-gradient-to-r from-green-900/30 to-blue-900/30 p-8 rounded-2xl border border-gold-600/50 mb-16">
+                    <h4 class="text-2xl font-bold mb-8 text-center text-gold-400">Environmental Impact Assessment</h4>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="leaf" class="w-10 h-10 text-white"></i>
+                            </div>
+                            <h5 class="text-lg font-bold mb-2 text-white">Carbon Negative</h5>
+                            <p class="text-gray-300">Removes more CO₂ than the energy required for operation</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="droplets" class="w-10 h-10 text-white"></i>
+                            </div>
+                            <h5 class="text-lg font-bold mb-2 text-white">Zero Waste</h5>
+                            <p class="text-gray-300">All captured CO₂ is converted into valuable products</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="zap" class="w-10 h-10 text-white"></i>
+                            </div>
+                            <h5 class="text-lg font-bold mb-2 text-white">Energy Efficient</h5>
+                            <p class="text-gray-300">Thermoelectric cooler generates electricity from temperature differentials</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Energy Generation -->
+                <div class="bg-gray-900 p-8 rounded-2xl border border-gold-600/30">
+                    <h4 class="text-2xl font-bold mb-6 text-gold-400">Integrated Energy Generation</h4>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h5 class="text-lg font-semibold mb-4 text-white">Thermoelectric Peltier System</h5>
+                            <p class="text-gray-300 mb-4">
+                                Our system incorporates a thermoelectric cooler that generates electricity from the temperature differential between the -60°C internal system and the 30°C external environment.
+                            </p>
+                            <div class="space-y-2">
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Internal Temperature:</span>
+                                    <span class="text-white">-60°C</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">External Temperature:</span>
+                                    <span class="text-white">30°C</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Temperature Differential:</span>
+                                    <span class="text-gold-400 font-bold">90°C</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="text-lg font-semibold mb-4 text-white">Energy Output Potential</h5>
+                            <p class="text-gray-300 mb-4">
+                                The significant temperature difference allows for substantial electron flow, making the system partially self-sustaining and reducing overall operational costs.
+                            </p>
+                            <div class="bg-black p-4 rounded-lg">
+                                <p class="text-gold-400 text-center font-semibold">
+                                    "Suitable for flowing electrons to permit electricity production"
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Improvements -->
+    <section id="future" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h3 class="text-4xl md:text-5xl font-bold text-center mb-16 text-gold-400">Future Innovations</h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-16">
+                    <div class="bg-gray-900 p-8 rounded-2xl border border-gold-600/30 card-hover">
+                        <h4 class="text-2xl font-bold mb-6 text-gold-400">Product Diversification</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-green-400 rounded-full mt-2"></div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Green Fuel Production</h5>
+                                    <p class="text-gray-300 text-sm">Convert solid CO₂ into sustainable fuel alternatives</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-blue-400 rounded-full mt-2"></div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Carbon Fiber Materials</h5>
+                                    <p class="text-gray-300 text-sm">Develop high-strength materials for aerospace and automotive industries</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Advanced Pharmaceuticals</h5>
+                                    <p class="text-gray-300 text-sm">Expand medical applications beyond digestive system treatments</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-900 p-8 rounded-2xl border border-gold-600/30 card-hover">
+                        <h4 class="text-2xl font-bold mb-6 text-gold-400">Technology Enhancements</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-red-400 rounded-full mt-2"></div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Compressor Integration</h5>
+                                    <p class="text-gray-300 text-sm">Add compression systems to increase pressure and efficiency</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-yellow-400 rounded-full mt-2"></div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Multi-Gas Capture</h5>
+                                    <p class="text-gray-300 text-sm">Expand to capture nitrogen dioxide, VOCs, and other pollutants</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Universal Application</h5>
+                                    <p class="text-gray-300 text-sm">Deploy across all chimney-equipped industrial facilities</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smart Monitoring -->
+                <div class="bg-gradient-to-r from-gray-800 to-black p-8 rounded-2xl border border-gold-600/50 mb-16">
+                    <h4 class="text-2xl font-bold mb-8 text-gold-400">Smart Monitoring & Control</h4>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h5 class="text-lg font-semibold mb-4 text-white">Temperature Monitoring System</h5>
+                            <p class="text-gray-300 mb-4">
+                                Advanced sensor arrays continuously monitor system temperature, ensuring optimal performance and safety. Real-time data logging enables predictive maintenance and efficiency optimization.
+                            </p>
+                            <div class="bg-gray-900 p-4 rounded-lg">
+                                <p class="text-sm text-gray-400 mb-2">Sensor Configuration:</p>
+                                <ul class="text-sm text-gray-300 space-y-1">
+                                    <li>• Precision thermocouples for -60°C monitoring</li>
+                                    <li>• Wireless data transmission capability</li>
+                                    <li>• Automated alert systems for anomalies</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="text-lg font-semibold mb-4 text-white">Mobile Application Interface</h5>
+                            <p class="text-gray-300 mb-4">
+                                Comprehensive mobile app provides remote monitoring, automated gate control, and system diagnostics. Operators can manage multiple installations from a centralized dashboard.
+                            </p>
+                            <div class="bg-gray-900 p-4 rounded-lg">
+                                <p class="text-gold-400 text-center font-mono text-sm">
+                                    <a href="https://ranyhan12.github.io/ronaaa/" class="hover:text-gold-300 transition-colors">
+                                        Mobile App Demo Available
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scaling Strategy -->
+                <div class="text-center">
+                    <h4 class="text-3xl font-bold mb-8 text-gold-400">Global Implementation Strategy</h4>
+                    <div class="grid md:grid-cols-4 gap-6">
+                        <div class="bg-gray-900 p-6 rounded-xl border border-gold-600/30">
+                            <div class="text-2xl font-bold text-gold-400 mb-2">Phase 1</div>
+                            <h5 class="font-semibold text-white mb-2">Pilot Programs</h5>
+                            <p class="text-gray-300 text-sm">Deploy in 10 major cement facilities across different regions</p>
+                        </div>
+                        <div class="bg-gray-900 p-6 rounded-xl border border-gold-600/30">
+                            <div class="text-2xl font-bold text-gold-400 mb-2">Phase 2</div>
+                            <h5 class="font-semibold text-white mb-2">Industry Expansion</h5>
+                            <p class="text-gray-300 text-sm">Scale to steel, aluminum, and chemical manufacturing industries</p>
+                        </div>
+                        <div class="bg-gray-900 p-6 rounded-xl border border-gold-600/30">
+                            <div class="text-2xl font-bold text-gold-400 mb-2">Phase 3</div>
+                            <h5 class="font-semibold text-white mb-2">Global Deployment</h5>
+                            <p class="text-gray-300 text-sm">Implement across all major industrial emission sources worldwide</p>
+                        </div>
+                        <div class="bg-gray-900 p-6 rounded-xl border border-gold-600/30">
+                            <div class="text-2xl font-bold text-gold-400 mb-2">Phase 4</div>
+                            <h5 class="font-semibold text-white mb-2">Innovation Hub</h5>
+                            <p class="text-gray-300 text-sm">Establish research centers for continuous technology advancement</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- References -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h3 class="text-3xl font-bold text-center mb-12 text-gold-400">Scientific References</h3>
+                <div class="grid md:grid-cols-2 gap-6 text-sm">
+                    <div class="bg-black p-6 rounded-xl border border-gold-600/30">
+                        <h4 class="font-semibold text-white mb-4">Industry Analysis</h4>
+                        <ul class="space-y-3 text-gray-300">
+                            <li>• Marlowe, I. (2003). Emission factors programme Task 4(b) – Review of cement sector Pollution Inventory</li>
+                            <li>• Bousil, N. (2016). The Cement Industry in Egypt: Challenges and innovative Cleaner Production solutions</li>
+                            <li>• Davda, K. (2024). How to Control Air Pollution in the Cement Industry</li>
+                        </ul>
+                    </div>
+                    <div class="bg-black p-6 rounded-xl border border-gold-600/30">
+                        <h4 class="font-semibold text-white mb-4">Technical Research</h4>
+                        <ul class="space-y-3 text-gray-300">
+                            <li>• Shin, Y., et al. (2019). Performance Characteristics of Automobile Air Conditioning Using R134a/R1234yf Mixture</li>
+                            <li>• Nogal, F. D., et al. (2008). Optimal Design of Mixed Refrigerant Cycles</li>
+                            <li>• Fenton, D. L., et al. (2019). Chapter 7 - Refrigeration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-gold-600/30">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="flex items-center justify-center space-x-3 mb-6">
+                    <div class="w-12 h-12 gold-gradient rounded-full flex items-center justify-center">
+                        <i data-lucide="wind" class="w-6 h-6 text-black"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold text-gold-400">Urban Air Detox</h2>
+                </div>
+                <p class="text-gray-400 mb-8">
+                    Transforming industrial emissions into valuable resources for a sustainable future
+                </p>
+                <div class="text-sm text-gray-500">
+                    © 2024 Urban Air Detox Project. Leading the revolution in carbon capture and conversion technology.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Dark mode detection
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-slide-up');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections for animation
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Add scroll-based navbar background
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                navbar.classList.add('bg-black');
+                navbar.classList.remove('bg-black/90');
+            } else {
+                navbar.classList.remove('bg-black');
+                navbar.classList.add('bg-black/90');
+            }
+        });
+    </script>
+</body>
+</html>
